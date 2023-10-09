@@ -68,7 +68,13 @@ in addition to the home module:
 > Cancer screening helps find cancer at an early stage
 
 ## Diagnosis & Treatment
-> Learn the options, benefits and risk for screening and treatment
+> Learn the options, benefits, and risks of screening and treatment
 
 ## Best Choice
-> Making an informed-decision about screening
+> Making an informed decision about screening
+
+
+# Prostate Cancer Screening Installation
+----
+
+In Progress
